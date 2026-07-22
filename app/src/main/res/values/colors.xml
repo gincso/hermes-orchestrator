@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hermes_primary">#FF6200EE</color>
+    <color name="hermes_primary_dark">#FF3700B3</color>
+    <color name="hermes_accent">#FF03DAC5</color>
+    <color name="hermes_background">#FF1C1B1F</color>
+    <color name="hermes_surface">#FF2D2D30</color>
+    <color name="hermes_on_primary">#FFFFFFFF</color>
+    <color name="hermes_on_secondary">#FF000000</color>
+    <color name="hermes_on_background">#FFE6E1E5</color>
+    <color name="hermes_on_surface">#FFE6E1E5</color>
+    <color name="hermes_status_good">#FF4CAF50</color>
+    <color name="hermes_status_warn">#FFFFC107</color>
+    <color name="hermes_status_bad">#FFF44336</color>
+    <color name="hermes_text_primary">#FFFFFFFF</color>
+    <color name="hermes_text_secondary">#FFB3B3B3</color>
+    <color name="hermes_text_hint">#FF808080</color>
+    <color name="hermes_input_bg">#FF3C3C3F</color>
+    <color name="hermes_card_bg">#FF2D2D30</color>
+    <color name="hermes_divider">#FF49454F</color>
+    <color name="hermes_header_bg">#FF1C1B1F</color>
+</resources>

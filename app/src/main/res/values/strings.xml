@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hermes Orchestrator</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_connected">✓ Connected</string>
+    <string name="status_disconnected">✗ Disconnected</string>
+    <string name="create_swarm">Create Swarm</string>
+    <string name="agent_count">Agent Count</string>
+    <string name="swarm_description">Swarm Description</string>
+    <string name="server_url_hint">http://2.25.189.57:8000</string>
+</resources>

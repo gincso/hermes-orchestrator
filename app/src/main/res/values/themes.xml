@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HermesOrchestrator" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/hermes_primary</item>
+        <item name="colorPrimaryDark">@color/hermes_primary_dark</item>
+        <item name="colorAccent">@color/hermes_accent</item>
+        <item name="android:colorBackground">@color/hermes_background</item>
+        <item name="android:statusBarColor">@color/hermes_header_bg</item>
+        <item name="android:navigationBarColor">@color/hermes_header_bg</item>
+    </style>
+</resources>

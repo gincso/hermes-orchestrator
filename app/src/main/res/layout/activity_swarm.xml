@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1C1B1F">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Swarm &amp; Orchestrator"
+            android:textSize="22sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Multi-agent swarms · Kanban boards · Task decomposition"
+            android:textSize="12sp"
+            android:textColor="#808080"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Board:"
+            android:textSize="12sp"
+            android:textColor="#808080"/>
+
+        <Spinner
+            android:id="@+id/boardSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#3C3C3F"
+            android:padding="10dp"
+            android:layout_marginBottom="12dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <EditText
+                android:id="@+id/boardNameInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="New board name"
+                android:textColor="#E0E0E0"
+                android:textColorHint="#666666"
+                android:background="#3C3C3F"
+                android:padding="10dp"
+                android:singleLine="true"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/createBoardBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="+ Board"
+                android:backgroundTint="#E65100"
+                android:textColor="#FFFFFF"
+                android:padding="10dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="─── Swarm ───"
+            android:textSize="12sp"
+            android:textColor="#FF9800"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/goalInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Swarm goal e.g. Build a REST API"
+            android:textColor="#E0E0E0"
+            android:textColorHint="#666666"
+            android:background="#3C3C3F"
+            android:padding="10dp"
+            android:singleLine="true"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Workers:"
+            android:textSize="12sp"
+            android:textColor="#808080"
+            android:layout_marginTop="4dp"/>
+
+        <Button
+            android:id="@+id/selectWorkersBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tap to select workers"
+            android:backgroundTint="#3C3C3F"
+            android:textColor="#E0E0E0"
+            android:gravity="start|center_vertical"
+            android:padding="12dp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/selectedWorkersView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No workers selected"
+            android:textSize="11sp"
+            android:textColor="#808080"
+            android:padding="4dp"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="4dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Verifier:"
+                    android:textSize="11sp"
+                    android:textColor="#808080"/>
+
+                <Spinner
+                    android:id="@+id/verifierSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#3C3C3F"
+                    android:padding="6dp"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="4dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Synthesizer:"
+                    android:textSize="11sp"
+                    android:textColor="#808080"/>
+
+                <Spinner
+                    android:id="@+id/synthSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#3C3C3F"
+                    android:padding="6dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/createSwarmBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Swarm"
+            android:backgroundTint="#FF9800"
+            android:textColor="#FFFFFF"
+            android:padding="10dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="─── Tasks ───"
+            android:textSize="12sp"
+            android:textColor="#2196F3"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/taskTitleInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Task title"
+            android:textColor="#E0E0E0"
+            android:textColorHint="#666666"
+            android:background="#3C3C3F"
+            android:padding="10dp"
+            android:singleLine="true"
+            android:layout_marginBottom="4dp"/>
+
+        <EditText
+            android:id="@+id/taskBodyInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Task description (optional)"
+            android:textColor="#E0E0E0"
+            android:textColorHint="#666666"
+            android:background="#3C3C3F"
+            android:padding="10dp"
+            android:singleLine="true"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <Button
+                android:id="@+id/createTaskBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Create Task"
+                android:backgroundTint="#2196F3"
+                android:textColor="#FFFFFF"
+                android:padding="10dp"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/decomposeBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Decompose"
+                android:backgroundTint="#9C27B0"
+                android:textColor="#FFFFFF"
+                android:padding="10dp"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/listTasksBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="List Tasks"
+            android:backgroundTint="#00695C"
+            android:textColor="#FFFFFF"
+            android:padding="10dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/orchStatusBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Orchestrator Status"
+            android:backgroundTint="#4A148C"
+            android:textColor="#FFFFFF"
+            android:padding="10dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="─── Output ───"
+            android:textSize="12sp"
+            android:textColor="#4CAF50"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/outputView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ready"
+            android:textSize="11sp"
+            android:textColor="#B3B3B3"
+            android:padding="12dp"
+            android:background="#2D2D30"
+            android:minHeight="80dp"/>
+
+    </LinearLayout>
+</ScrollView>

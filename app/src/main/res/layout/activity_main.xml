@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1C1B1F">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hermes Orchestrator"
+            android:textSize="26sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AI Agent · Swarm · Projects · Kanban"
+            android:textSize="13sp"
+            android:textColor="#B3B3B3"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Provider:"
+            android:textSize="12sp"
+            android:textColor="#808080"/>
+
+        <Spinner
+            android:id="@+id/providerSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#3C3C3F"
+            android:padding="10dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Model:"
+            android:textSize="12sp"
+            android:textColor="#808080"/>
+
+        <Spinner
+            android:id="@+id/modelSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#3C3C3F"
+            android:padding="10dp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/modelView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="11sp"
+            android:textColor="#666666"
+            android:padding="6dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/statusView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Connecting..."
+            android:textSize="14sp"
+            android:textColor="#4CAF50"
+            android:padding="12dp"
+            android:background="#2D2D30"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/agentView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Agent: Checking..."
+            android:textSize="12sp"
+            android:textColor="#B3B3B3"
+            android:padding="10dp"
+            android:background="#2D2D30"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/swarmView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Swarm: Ready"
+            android:textSize="12sp"
+            android:textColor="#B3B3B3"
+            android:padding="10dp"
+            android:background="#2D2D30"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/healthBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Refresh Status"
+            android:backgroundTint="#6200EE"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/chatBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hermes Chat"
+            android:backgroundTint="#00695C"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/swarmBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Create Swarm"
+            android:backgroundTint="#3700B3"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/projectsBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Projects &amp; Kanban"
+            android:backgroundTint="#E65100"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/skillsBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Browse Skills"
+            android:backgroundTint="#880E4F"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/settingsBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="API Keys &amp; Settings"
+            android:backgroundTint="#4A148C"
+            android:textColor="#FFFFFF"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>
